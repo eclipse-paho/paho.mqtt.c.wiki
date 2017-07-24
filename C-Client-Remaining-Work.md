@@ -4,7 +4,4 @@ I've not been able to spend as much time as I would like keeping up to date with
 
 * WebSockets support.  A nice to have, but maybe complex to implement in C.
 * Some clients have throttling, but I'm not sure of the utility of this.
-* A number of new build methods have been contributed.  I'd prefer not to have 5 methods to maintain ideally, but I don't have a good answer to this at the moment.
-* CI for Windows (AppVeyor), Mac builds.
-* Open bugs, obviously.
 
