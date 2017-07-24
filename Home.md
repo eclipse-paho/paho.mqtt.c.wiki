@@ -1,1 +1,1 @@
-This repository contains an MQTT C client.  It is part of the [Eclipse Paho](http://eclipse.org/paho) project, where other clients and utilities can also be found.
+This repository contains an MQTT C client.  It is part of the [Eclipse Paho](http://eclipse.org/paho) project, where other [clients and utilities](https://www.eclipse.org/paho/downloads.php) can also be found.
