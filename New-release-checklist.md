@@ -5,7 +5,7 @@
 3. check binary backward compatibility
 
 4. merge develop branch into master
-  - make sure version in version files is correct in master as well as develop
+     - make sure version in version files is correct in master as well as develop
 
 5. generate docs (make html) and update the docs folder
 
