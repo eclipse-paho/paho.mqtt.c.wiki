@@ -7,12 +7,14 @@
 4. merge develop branch into master
      - make sure version in version files is correct in master as well as develop
 
-5. generate docs (make html) and update the docs folder
+5. Update version numbers in artifact_linux.yml and artifact_macos.yml workflow files in the master branch
 
-6. push all updates and make sure the builds work
+6. generate docs (make html) and update the docs folder
 
-7. tag the release, assuming all the previous steps have worked
+7. push all updates and make sure the builds work
 
-8. update the release with the build artifacts
+8. tag the release, assuming all the previous steps have worked
 
-9. update the Paho website - and any other online docs
+9. update the release with the build artifacts
+
+10. update the Paho website - and any other online docs
