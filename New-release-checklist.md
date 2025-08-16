@@ -1,6 +1,7 @@
 1. check copyright dates in doc sections in MQTTAsync.h and MQTTClient.h
 
 2. update version number (major.minor.patch) in version files
+    * also in main CMake file to match
 
 3. update version numbers in doc sections in MQTTAsync.h and MQTTClient.h 
 
