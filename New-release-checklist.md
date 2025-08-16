@@ -5,20 +5,22 @@
 
 3. update version numbers in doc sections in MQTTAsync.h and MQTTClient.h 
 
-4. check binary backward compatibility
+4. update version numbers in artifact_linux.yml and artifact_macos.yml workflow files
 
-5. merge develop branch into master
+5. check binary backward compatibility
+
+6. merge develop branch into master
      - make sure version in version files is correct in master as well as develop
 
-6. Update version numbers in artifact_linux.yml and artifact_macos.yml workflow files in the master branch
+7. Ensure version numbers in artifact_linux.yml and artifact_macos.yml workflow files in the master branch are correct
 
-7. generate docs (make html) and update the docs folder
+8. generate docs (make html) and update the docs folder
      * don't forget the .nojekyll file in the docs directory to allow pages starting with _ in Github docs
 
-8. push all updates and make sure the builds work
+9. push all updates and make sure the builds work
 
-9. tag the release, assuming all the previous steps have worked
+10. tag the release, assuming all the previous steps have worked
 
-10. update the release with the build artifacts
+11. update the release with the build artifacts
 
-11. update the Paho website - and any other online docs
+12. update the Paho website - and any other online docs
