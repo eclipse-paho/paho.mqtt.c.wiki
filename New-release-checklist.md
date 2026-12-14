@@ -19,7 +19,8 @@
 
 9. push all updates and make sure the builds work
 
-10. tag the release, assuming all the previous steps have worked - ensure the tags are correct before pushing!
+10. tag the release, assuming all the previous steps have worked 
+     - ensure the tags are correct before pushing!
 
 11. update the release with the build artifacts
 
